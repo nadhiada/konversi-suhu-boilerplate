@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:boilerplate/domain/repository/user/user_repository.dart';
 import 'package:boilerplate/data/sharedpref/shared_preference_helper.dart';
+import 'package:firebase_auth/firebase_auth.dart' as firebase;
 
 import '../../../domain/entity/user/user.dart';
 import '../../../domain/usecase/user/login_usecase.dart';
@@ -16,7 +17,21 @@ class UserRepositoryImpl extends UserRepository {
   // Login:---------------------------------------------------------------------
   @override
   Future<User?> login(LoginParams params) async {
-    return await Future.delayed(Duration(seconds: 2), () => User());
+    try {
+      final credential = await firebase.FirebaseAuth.instance
+          .signInWithEmailAndPassword(
+        email: params.username,
+        password: params.password,
+      );
+
+      final firebaseUser = credential.user;
+      if (firebaseUser != null) {
+        return User();
+      }
+      return null;
+    } on firebase.FirebaseAuthException catch (e) {
+      throw e;
+    }
   }
 
   @override

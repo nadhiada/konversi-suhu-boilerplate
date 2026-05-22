@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "873355875718",
+    "project_id": "konversi-suhu-290df",
+    "storage_bucket": "konversi-suhu-290df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873355875718:android:5949809f1ef97f38a30807",
+        "android_client_info": {
+          "package_name": "com.iotecksolutions.todoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUhx4CALhGr7PdIJK1Q67fzsKXwvo_z1c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
