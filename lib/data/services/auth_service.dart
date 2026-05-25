@@ -10,7 +10,7 @@ class AuthService {
         password: password,
       );
       return credential.user;
-    } on firebase.FirebaseAuthException catch (e) {
+    } on firebase.FirebaseAuthException {
       rethrow;
     }
   }

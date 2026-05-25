@@ -52,7 +52,7 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             const SizedBox(height: 20),
             DropdownButtonFormField<String>(
-              value: provider.satuanInput,
+              initialValue: provider.satuanInput,
               decoration: const InputDecoration(
                 labelText: 'Satuan Input',
                 border: OutlineInputBorder(),
